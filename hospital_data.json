@@ -1,0 +1,42 @@
+{
+    "patients": [
+        {
+            "name": "Rahul Sharma",
+            "age": 32,
+            "gender": "Male",
+            "phone": "9876543210",
+            "patient_id": "P101",
+            "disease": "Fever & Cold",
+            "status": "Admitted"
+        },
+        {
+            "name": "Priya Verma",
+            "age": 27,
+            "gender": "Female",
+            "phone": "9123456789",
+            "patient_id": "P102",
+            "disease": "Migraine",
+            "status": "Discharged"
+        }
+    ],
+    "doctors": [
+        {
+            "name": "Dr. Ankit Mehta",
+            "age": 45,
+            "gender": "Male",
+            "phone": "9988776655",
+            "doctor_id": "D201",
+            "specialization": "Cardiology",
+            "experience": 15
+        },
+        {
+            "name": "Dr. Sunita Rao",
+            "age": 38,
+            "gender": "Female",
+            "phone": "8877665544",
+            "doctor_id": "D202",
+            "specialization": "Neurology",
+            "experience": 10
+        }
+    ]
+}
